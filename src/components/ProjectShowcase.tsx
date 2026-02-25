@@ -9,85 +9,86 @@ export default function ProjectShowcase() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="projects" className="py-24 relative" ref={ref}>
-      <div className="max-w-6xl mx-auto px-4">
+    <section id="projects" className="py-28 relative" ref={ref}>
+      <div className="separator-line mb-28" />
+
+      <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.7 }}
+          transition={{ duration: 0.6 }}
+          className="flex items-center gap-4 mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-2 text-gradient-cyan font-mono">
-            &gt; Projects
+          <div className="w-10 h-px bg-auto-red" />
+          <h2 className="text-sm font-mono uppercase tracking-[0.2em] text-auto-red">
+            Featured Projects
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-neural-cyan to-neural-purple mb-12 rounded-full" />
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
           {featuredProjects.map((project, i) => (
             <motion.div
               key={project.title}
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: 0.1 + i * 0.1 }}
-              className="group p-6 rounded-2xl bg-neural-card/50 border border-neural-border card-hover flex flex-col"
+              transition={{ duration: 0.5, delay: 0.1 + i * 0.08 }}
+              className="group rounded-xl bg-auto-carbon border border-auto-asphalt card-hover-auto overflow-hidden flex flex-col"
             >
-              <div className="flex items-center justify-between mb-4">
-                <span
-                  className="px-3 py-1 text-xs font-mono rounded-full border"
-                  style={{
-                    color: project.domainColor,
-                    borderColor: `${project.domainColor}40`,
-                    backgroundColor: `${project.domainColor}10`,
-                  }}
-                >
-                  {project.domain}
-                </span>
-                <svg
-                  className="w-5 h-5 text-gray-600 group-hover:text-neural-cyan transition-colors"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={1.5}
-                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-                  />
-                </svg>
-              </div>
-
-              <h3 className="text-lg font-bold text-white mb-1 group-hover:text-neural-cyan transition-colors">
-                {project.title}
-              </h3>
-              <p className="text-xs text-gray-500 font-mono mb-3">
-                {project.client}
-              </p>
-              <p className="text-sm text-gray-400 mb-4 flex-grow">
-                {project.description}
-              </p>
-
               <div
-                className="p-3 rounded-lg mb-4 border"
+                className="h-1 w-full"
                 style={{
-                  borderColor: `${project.domainColor}20`,
-                  backgroundColor: `${project.domainColor}08`,
+                  background: `linear-gradient(90deg, ${project.domainColor}, ${project.domainColor}40)`,
                 }}
-              >
-                <p className="text-xs font-mono" style={{ color: project.domainColor }}>
-                  ⚡ {project.impact}
-                </p>
-              </div>
+              />
 
-              <div className="flex flex-wrap gap-2">
-                {project.tech.map((t) => (
+              <div className="p-6 flex flex-col flex-grow">
+                <div className="flex items-center justify-between mb-4">
                   <span
-                    key={t}
-                    className="px-2 py-1 text-xs rounded bg-neural-surface border border-neural-border text-gray-400"
+                    className="px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider rounded border"
+                    style={{
+                      color: project.domainColor,
+                      borderColor: `${project.domainColor}30`,
+                      backgroundColor: `${project.domainColor}08`,
+                    }}
                   >
-                    {t}
+                    {project.domain}
                   </span>
-                ))}
+                  <svg
+                    className="w-4 h-4 text-zinc-600 group-hover:text-auto-red transition-colors"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 17L17 7M17 7H7M17 7v10" />
+                  </svg>
+                </div>
+
+                <h3 className="text-lg font-bold text-white mb-1 group-hover:text-auto-red transition-colors">
+                  {project.title}
+                </h3>
+                <p className="text-xs text-zinc-600 font-mono mb-4">
+                  {project.client}
+                </p>
+                <p className="text-sm text-zinc-400 mb-5 flex-grow leading-relaxed">
+                  {project.description}
+                </p>
+
+                <div className="p-3 rounded-lg bg-[#0a0a0a] border border-auto-asphalt mb-5">
+                  <p className="text-xs font-mono" style={{ color: project.domainColor }}>
+                    ↗ {project.impact}
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap gap-1.5">
+                  {project.tech.map((t) => (
+                    <span
+                      key={t}
+                      className="px-2 py-1 text-[10px] rounded bg-auto-asphalt text-zinc-500 font-mono"
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
               </div>
             </motion.div>
           ))}

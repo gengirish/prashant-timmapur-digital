@@ -30,34 +30,49 @@ export default function Navbar() {
       transition={{ duration: 0.6, ease: "easeOut" }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-neural-bg/90 backdrop-blur-xl border-b border-neural-border"
+          ? "bg-[#0a0a0a]/95 backdrop-blur-xl border-b border-auto-asphalt"
           : "bg-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <a href="#" className="text-xl font-bold font-mono text-gradient-cyan">
-            {personalInfo.name.split(" ")[0]}.dev
+          <a href="#" className="flex items-center gap-2">
+            <div className="w-8 h-8 rounded bg-auto-red flex items-center justify-center">
+              <span className="text-white font-black text-sm">
+                {personalInfo.name.charAt(0)}
+              </span>
+            </div>
+            <span className="text-lg font-bold text-white tracking-tight">
+              {personalInfo.name.split(" ")[0]}
+              <span className="text-auto-red">.</span>
+            </span>
           </a>
 
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-1">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm text-gray-400 hover:text-neural-cyan transition-colors neural-line"
+                className="px-4 py-2 text-sm text-zinc-400 hover:text-white hover:bg-white/5 rounded-lg transition-all duration-200"
               >
                 {link.label}
               </a>
             ))}
           </div>
 
+          <a
+            href={`mailto:${personalInfo.email}`}
+            className="hidden md:flex items-center gap-2 px-4 py-2 bg-auto-red/10 border border-auto-red/30 text-auto-red rounded-lg text-sm hover:bg-auto-red/20 transition-all"
+          >
+            Hire Me
+          </a>
+
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="md:hidden text-gray-400 hover:text-neural-cyan"
+            className="md:hidden text-zinc-400 hover:text-white p-2"
             aria-label="Toggle menu"
           >
-            <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               {mobileOpen ? (
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
               ) : (
@@ -74,15 +89,15 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-neural-surface/95 backdrop-blur-xl border-b border-neural-border"
+            className="md:hidden bg-[#0a0a0a]/98 backdrop-blur-xl border-b border-auto-asphalt"
           >
-            <div className="px-4 py-4 space-y-3">
+            <div className="px-6 py-4 space-y-1">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block text-gray-400 hover:text-neural-cyan transition-colors py-2"
+                  className="block text-zinc-400 hover:text-white py-3 px-3 rounded-lg hover:bg-white/5 transition-all"
                 >
                   {link.label}
                 </a>

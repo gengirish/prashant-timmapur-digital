@@ -10,15 +10,24 @@ const config: Config = {
     extend: {
       colors: {
         neural: {
-          bg: "#030014",
-          surface: "#0f0f23",
-          card: "#1a1a2e",
-          border: "#16213e",
-          cyan: "#00d4ff",
-          purple: "#7c3aed",
-          pink: "#f472b6",
-          green: "#34d399",
-          amber: "#fbbf24",
+          bg: "#0a0a0a",
+          surface: "#141414",
+          card: "#1c1c1c",
+          border: "#2a2a2a",
+          cyan: "#3b82f6",
+          purple: "#a1a1aa",
+          pink: "#ef4444",
+          green: "#22c55e",
+          amber: "#f59e0b",
+        },
+        auto: {
+          red: "#e63946",
+          chrome: "#d4d4d8",
+          steel: "#71717a",
+          carbon: "#18181b",
+          blue: "#2563eb",
+          gold: "#eab308",
+          asphalt: "#27272a",
         },
       },
       fontFamily: {
@@ -31,15 +40,18 @@ const config: Config = {
         "glow": "glow 2s ease-in-out infinite alternate",
         "slide-up": "slideUp 0.5s ease-out",
         "fade-in": "fadeIn 0.5s ease-out",
+        "rev": "rev 1.5s ease-out",
+        "dash": "dash 2s ease-in-out infinite",
+        "speedline": "speedline 0.8s ease-out forwards",
       },
       keyframes: {
         float: {
           "0%, 100%": { transform: "translateY(0px)" },
-          "50%": { transform: "translateY(-20px)" },
+          "50%": { transform: "translateY(-10px)" },
         },
         glow: {
-          "0%": { boxShadow: "0 0 5px rgba(0, 212, 255, 0.2)" },
-          "100%": { boxShadow: "0 0 20px rgba(0, 212, 255, 0.6)" },
+          "0%": { boxShadow: "0 0 5px rgba(230, 57, 70, 0.2)" },
+          "100%": { boxShadow: "0 0 25px rgba(230, 57, 70, 0.5)" },
         },
         slideUp: {
           "0%": { transform: "translateY(20px)", opacity: "0" },
@@ -48,6 +60,20 @@ const config: Config = {
         fadeIn: {
           "0%": { opacity: "0" },
           "100%": { opacity: "1" },
+        },
+        rev: {
+          "0%": { width: "0%" },
+          "100%": { width: "100%" },
+        },
+        dash: {
+          "0%": { strokeDashoffset: "283" },
+          "50%": { strokeDashoffset: "75" },
+          "100%": { strokeDashoffset: "283" },
+        },
+        speedline: {
+          "0%": { transform: "scaleX(0)", opacity: "0" },
+          "50%": { opacity: "1" },
+          "100%": { transform: "scaleX(1)", opacity: "1" },
         },
       },
     },

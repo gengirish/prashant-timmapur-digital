@@ -24,7 +24,7 @@ export const skillCategories = [
   {
     name: "Backend Development",
     icon: "⚙️",
-    color: "#00d4ff",
+    color: "#e63946",
     skills: [
       "Java",
       "Spring Boot",
@@ -39,7 +39,7 @@ export const skillCategories = [
   {
     name: "Frontend Development",
     icon: "🎨",
-    color: "#7c3aed",
+    color: "#2563eb",
     skills: [
       "React",
       "Next.js",
@@ -54,7 +54,7 @@ export const skillCategories = [
   {
     name: "Cloud & DevOps",
     icon: "☁️",
-    color: "#34d399",
+    color: "#22c55e",
     skills: [
       "AWS",
       "Docker",
@@ -69,7 +69,7 @@ export const skillCategories = [
   {
     name: "Data & Databases",
     icon: "🗄️",
-    color: "#f472b6",
+    color: "#f59e0b",
     skills: [
       "PostgreSQL",
       "MongoDB",
@@ -82,7 +82,7 @@ export const skillCategories = [
   {
     name: "Architecture & Practices",
     icon: "🏗️",
-    color: "#fbbf24",
+    color: "#a1a1aa",
     skills: [
       "System Design",
       "Design Patterns",
@@ -103,7 +103,7 @@ export const experience = [
     companyType: "Enterprise SaaS",
     period: "Jan 2022 – Present",
     domain: "Enterprise SaaS",
-    domainColor: "#00d4ff",
+    domainColor: "#e63946",
     accuracy: 95,
     loss: 0.05,
     description:
@@ -132,7 +132,7 @@ export const experience = [
     companyType: "Product Development",
     period: "Jun 2019 – Dec 2021",
     domain: "Product Dev",
-    domainColor: "#7c3aed",
+    domainColor: "#2563eb",
     accuracy: 85,
     loss: 0.15,
     description:
@@ -161,7 +161,7 @@ export const experience = [
     companyType: "IT Services",
     period: "Aug 2016 – May 2019",
     domain: "IT Services",
-    domainColor: "#34d399",
+    domainColor: "#22c55e",
     accuracy: 72,
     loss: 0.28,
     description:
@@ -190,7 +190,7 @@ export const experience = [
     companyType: "Consulting",
     period: "Jul 2013 – Jul 2016",
     domain: "Consulting",
-    domainColor: "#f472b6",
+    domainColor: "#f59e0b",
     accuracy: 58,
     loss: 0.42,
     description:
@@ -210,7 +210,7 @@ export const featuredProjects = [
     title: "Microservices Platform",
     client: "Enterprise Tech Company",
     domain: "Enterprise SaaS",
-    domainColor: "#00d4ff",
+    domainColor: "#e63946",
     description:
       "Designed and built a cloud-native microservices platform with event-driven architecture serving millions of daily users.",
     impact: "10M+ daily transactions with 99.99% uptime",
@@ -220,7 +220,7 @@ export const featuredProjects = [
     title: "Real-time Analytics Dashboard",
     client: "Product Startup",
     domain: "Analytics",
-    domainColor: "#7c3aed",
+    domainColor: "#2563eb",
     description:
       "Full-stack analytics platform providing real-time insights through interactive visualizations and customizable reports.",
     impact: "Used by 500+ enterprise clients for data-driven decisions",
@@ -230,7 +230,7 @@ export const featuredProjects = [
     title: "Payment Processing Engine",
     client: "Banking Client",
     domain: "FinTech",
-    domainColor: "#34d399",
+    domainColor: "#22c55e",
     description:
       "High-throughput payment processing system handling multi-channel transactions with real-time fraud detection.",
     impact: "₹100Cr+ monthly transaction volume processed securely",
@@ -240,7 +240,7 @@ export const featuredProjects = [
     title: "E-commerce Platform",
     client: "Retail Client",
     domain: "E-commerce",
-    domainColor: "#f472b6",
+    domainColor: "#f59e0b",
     description:
       "Scalable e-commerce platform with inventory management, order processing, and customer engagement features.",
     impact: "50% improvement in order processing speed",
@@ -250,7 +250,7 @@ export const featuredProjects = [
     title: "CI/CD Automation Framework",
     client: "Internal Tooling",
     domain: "DevOps",
-    domainColor: "#fbbf24",
+    domainColor: "#a1a1aa",
     description:
       "End-to-end CI/CD pipeline framework that automated build, test, and deployment processes across multiple teams.",
     impact: "Reduced deployment time from days to under 1 hour",
@@ -305,7 +305,7 @@ export const domains = [
 export const skillJourney = [
   {
     skill: "Java",
-    color: "#00d4ff",
+    color: "#e63946",
     milestones: [
       { company: "Consultancy", year: 2013, level: 30 },
       { company: "IT Services", year: 2016, level: 60 },
@@ -315,7 +315,7 @@ export const skillJourney = [
   },
   {
     skill: "Cloud/AWS",
-    color: "#34d399",
+    color: "#22c55e",
     milestones: [
       { company: "IT Services", year: 2017, level: 20 },
       { company: "Startup", year: 2019, level: 50 },
@@ -324,7 +324,7 @@ export const skillJourney = [
   },
   {
     skill: "React",
-    color: "#7c3aed",
+    color: "#2563eb",
     milestones: [
       { company: "Startup", year: 2019, level: 40 },
       { company: "Enterprise", year: 2022, level: 80 },
@@ -332,7 +332,7 @@ export const skillJourney = [
   },
   {
     skill: "System Design",
-    color: "#fbbf24",
+    color: "#f59e0b",
     milestones: [
       { company: "IT Services", year: 2018, level: 25 },
       { company: "Startup", year: 2020, level: 55 },
@@ -378,28 +378,28 @@ export const graphNodes = [
   {
     id: "Consultancy",
     domain: "Consulting",
-    color: "#f472b6",
+    color: "#f59e0b",
     years: "2013-2016",
     size: 2,
   },
   {
     id: "IT Services",
     domain: "IT Services",
-    color: "#34d399",
+    color: "#22c55e",
     years: "2016-2019",
     size: 3,
   },
   {
     id: "Startup",
     domain: "Product Dev",
-    color: "#7c3aed",
+    color: "#2563eb",
     years: "2019-2021",
     size: 3,
   },
   {
     id: "Enterprise",
     domain: "Enterprise SaaS",
-    color: "#00d4ff",
+    color: "#e63946",
     years: "2022-Now",
     size: 5,
   },
